@@ -1,0 +1,24 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: terraform-google-billing-export-views
+  namespace: altissimo
+  description: Creates consumer-side BigQuery authorized views over Google Cloud Billing exports
+  annotations:
+    github.com/project-slug: altissimo-hq/terraform-google-billing-export-views
+    altissimo.io/terraform-registry: altissimo-hq/billing-export-views/google
+  tags:
+    - bigquery
+    - billing
+    - google
+    - terraform
+    - terraform-modules
+  links:
+    - url: https://registry.terraform.io/modules/altissimo-hq/billing-export-views/google/latest
+      title: Terraform Registry
+      icon: web
+spec:
+  type: terraform-module
+  lifecycle: production
+  owner: group:default/altissimo-agent
+  system: altissimo/terraform-modules
